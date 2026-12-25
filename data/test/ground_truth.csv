@@ -1,0 +1,121 @@
+doc_id,kind,prompt,root,copy_type,units,student
+EP1_00,essay,P1,EP1_00,original,"[0, 1, 2]",Uma D.
+EP1_01,essay,P1,EP1_01,original,"[0, 1, 2, 3, 4]",Sami P.
+EP1_02,essay,P1,EP1_02,original,"[0, 1, 2]",Quin F.
+EP1_03,essay,P1,EP1_03,original,"[0, 1, 2]",Nico E.
+EP1_04,essay,P1,EP1_04,original,"[0, 1, 2, 3, 4]",Hana S.
+EP1_05,essay,P1,EP1_05,original,"[0, 1, 2]",Wren D.
+EP1_06,essay,P1,EP1_06,original,"[0, 1, 2]",Gus L.
+EP1_07,essay,P1,EP1_07,original,"[0, 1, 2]",Ivo E.
+EP1_08,essay,P1,EP1_08,original,"[0, 1, 2]",Oda S.
+EP1_c00,essay,P1,EP1_05,verbatim,"[0, 1, 2]",Vic V.
+EP1_c01,essay,P1,EP1_00,verbatim,"[0, 1, 2]",Cato T.
+EP1_c02,essay,P1,EP1_03,verbatim,"[0, 1, 2]",Wren E.
+EP1_c03,essay,P1,EP1_05,paraphrase,"[0, 1, 2]",Zed S.
+EP1_c04,essay,P1,EP1_07,paraphrase,"[0, 1, 2]",Xia B.
+EP1_c05,essay,P1,EP1_02,paraphrase,"[0, 1, 2]",Juno B.
+EP1_c06,essay,P1,EP1_02,partial,"[0, 1]",Bela N.
+EP1_c07,essay,P1,EP1_02,partial,"[0, 1]",Quin P.
+EP1_c08,essay,P1,EP1_03,partial,[0],Hana K.
+EP2_00,essay,P2,EP2_00,original,"[0, 1, 2]",Uma H.
+EP2_01,essay,P2,EP2_01,original,"[0, 1, 2]",Cato K.
+EP2_02,essay,P2,EP2_02,original,"[0, 1, 2]",Vic S.
+EP2_03,essay,P2,EP2_03,original,"[0, 1, 2, 3, 4]",Yan C.
+EP2_04,essay,P2,EP2_04,original,"[0, 1, 2, 3, 4]",Xia R.
+EP2_05,essay,P2,EP2_05,original,"[0, 1, 2, 3]",Mina T.
+EP2_06,essay,P2,EP2_06,original,"[0, 1, 2]",Xia V.
+EP2_07,essay,P2,EP2_07,original,"[0, 1, 2]",Bela H.
+EP2_08,essay,P2,EP2_08,original,"[0, 1, 2, 3, 4]",Kira M.
+EP2_c00,essay,P2,EP2_07,verbatim,"[0, 1, 2]",Gus D.
+EP2_c01,essay,P2,EP2_01,verbatim,"[0, 1, 2]",Eko P.
+EP2_c02,essay,P2,EP2_02,verbatim,"[0, 1, 2]",Dina N.
+EP2_c03,essay,P2,EP2_01,paraphrase,"[0, 1, 2]",Xia C.
+EP2_c04,essay,P2,EP2_05,paraphrase,"[0, 1, 2, 3]",Mina S.
+EP2_c05,essay,P2,EP2_03,paraphrase,"[0, 1, 2, 3, 4]",Bela E.
+EP2_c06,essay,P2,EP2_07,partial,"[0, 2]",Yan H.
+EP2_c07,essay,P2,EP2_02,partial,"[1, 2]",Cato J.
+EP2_c08,essay,P2,EP2_07,partial,[2],Sami J.
+EP3_00,essay,P3,EP3_00,original,"[0, 1, 2]",Sami V.
+EP3_01,essay,P3,EP3_01,original,"[0, 1, 2]",Pia V.
+EP3_02,essay,P3,EP3_02,original,"[0, 1, 2, 3]",Juno S.
+EP3_03,essay,P3,EP3_03,original,"[0, 1, 2]",Pia G.
+EP3_04,essay,P3,EP3_04,original,"[0, 1, 2, 3]",Hana H.
+EP3_05,essay,P3,EP3_05,original,"[0, 1, 2, 3]",Vic A.
+EP3_06,essay,P3,EP3_06,original,"[0, 1, 2]",Ivo P.
+EP3_07,essay,P3,EP3_07,original,"[0, 1, 2]",Cato A.
+EP3_08,essay,P3,EP3_08,original,"[0, 1, 2]",Pia S.
+EP3_c00,essay,P3,EP3_04,verbatim,"[0, 1, 2, 3]",Sami H.
+EP3_c01,essay,P3,EP3_01,verbatim,"[0, 1, 2]",Bela G.
+EP3_c02,essay,P3,EP3_05,verbatim,"[0, 1, 2, 3]",Ivo G.
+EP3_c03,essay,P3,EP3_02,paraphrase,"[0, 1, 2, 3]",Yan D.
+EP3_c04,essay,P3,EP3_07,paraphrase,"[0, 1, 2]",Yan P.
+EP3_c05,essay,P3,EP3_01,paraphrase,"[0, 1, 2]",Gus T.
+EP3_c06,essay,P3,EP3_06,partial,"[1, 2]",Gus C.
+EP3_c07,essay,P3,EP3_07,partial,"[1, 2]",Rui F.
+EP3_c08,essay,P3,EP3_06,partial,"[0, 2]",Kira G.
+EP4_00,essay,P4,EP4_00,original,"[0, 1, 2, 3]",Kira V.
+EP4_01,essay,P4,EP4_01,original,"[0, 1, 2, 3]",Ari T.
+EP4_02,essay,P4,EP4_02,original,"[0, 1, 2, 3]",Xia T.
+EP4_03,essay,P4,EP4_03,original,"[0, 1, 2, 3]",Wren K.
+EP4_04,essay,P4,EP4_04,original,"[0, 1, 2]",Eko F.
+EP4_05,essay,P4,EP4_05,original,"[0, 1, 2, 3]",Cato L.
+EP4_06,essay,P4,EP4_06,original,"[0, 1, 2]",Quin E.
+EP4_07,essay,P4,EP4_07,original,"[0, 1, 2]",Ivo C.
+EP4_08,essay,P4,EP4_08,original,"[0, 1, 2, 3, 4]",Uma J.
+EP4_c00,essay,P4,EP4_00,verbatim,"[0, 1, 2, 3]",Rui B.
+EP4_c01,essay,P4,EP4_07,verbatim,"[0, 1, 2]",Oda R.
+EP4_c02,essay,P4,EP4_04,verbatim,"[0, 1, 2]",Cato M.
+EP4_c03,essay,P4,EP4_01,paraphrase,"[0, 1, 2, 3]",Juno C.
+EP4_c04,essay,P4,EP4_04,paraphrase,"[0, 1, 2]",Wren N.
+EP4_c05,essay,P4,EP4_05,paraphrase,"[0, 1, 2, 3]",Yan W.
+EP4_c06,essay,P4,EP4_01,partial,"[0, 1]",Cato D.
+EP4_c07,essay,P4,EP4_04,partial,[0],Ari D.
+EP4_c08,essay,P4,EP4_01,partial,"[2, 3]",Leo E.
+CT1_00,code,T1,CT1_00,original,"[0, 1, 2, 3]",Hana E.
+CT1_01,code,T1,CT1_01,original,"[0, 1, 2, 3]",Juno L.
+CT1_02,code,T1,CT1_02,original,"[0, 1, 2, 3]",Wren S.
+CT1_03,code,T1,CT1_03,original,"[0, 1, 2, 3]",Xia F.
+CT1_04,code,T1,CT1_04,original,"[0, 1, 2, 3]",Rui W.
+CT1_05,code,T1,CT1_05,original,"[0, 1, 2, 3]",Kira M.
+CT1_06,code,T1,CT1_06,original,"[0, 1, 2, 3]",Tia V.
+CT1_07,code,T1,CT1_07,original,"[0, 1, 2, 3]",Dina J.
+CT1_c00,code,T1,CT1_01,renamed,"[0, 1, 2, 3]",Vic A.
+CT1_c01,code,T1,CT1_03,renamed,"[0, 1, 2, 3]",Gus V.
+CT1_c02,code,T1,CT1_00,renamed,"[0, 1, 2, 3]",Vic B.
+CT1_c03,code,T1,CT1_03,reordered,"[0, 1, 2, 3]",Vic S.
+CT1_c04,code,T1,CT1_06,reordered,"[0, 1, 2, 3]",Kira H.
+CT1_c05,code,T1,CT1_07,reordered,"[0, 1, 2, 3]",Zed K.
+CT1_c06,code,T1,CT1_05,partial,"[0, 2]",Mina S.
+CT1_c07,code,T1,CT1_02,partial,"[0, 3]",Fara N.
+CT2_00,code,T2,CT2_00,original,"[0, 1, 2, 3]",Rui P.
+CT2_01,code,T2,CT2_01,original,"[0, 1, 2, 3]",Hana L.
+CT2_02,code,T2,CT2_02,original,"[0, 1, 2, 3]",Mina N.
+CT2_03,code,T2,CT2_03,original,"[0, 1, 2, 3]",Fara A.
+CT2_04,code,T2,CT2_04,original,"[0, 1, 2, 3]",Oda F.
+CT2_05,code,T2,CT2_05,original,"[0, 1, 2, 3]",Cato R.
+CT2_06,code,T2,CT2_06,original,"[0, 1, 2, 3]",Nico E.
+CT2_07,code,T2,CT2_07,original,"[0, 1, 2, 3]",Uma H.
+CT2_c00,code,T2,CT2_01,renamed,"[0, 1, 2, 3]",Juno K.
+CT2_c01,code,T2,CT2_06,renamed,"[0, 1, 2, 3]",Oda D.
+CT2_c02,code,T2,CT2_02,renamed,"[0, 1, 2, 3]",Gus J.
+CT2_c03,code,T2,CT2_05,reordered,"[0, 1, 2, 3]",Leo K.
+CT2_c04,code,T2,CT2_00,reordered,"[0, 1, 2, 3]",Sami K.
+CT2_c05,code,T2,CT2_03,reordered,"[0, 1, 2, 3]",Yan M.
+CT2_c06,code,T2,CT2_04,partial,"[2, 3]",Eko A.
+CT2_c07,code,T2,CT2_06,partial,"[0, 1]",Kira T.
+CT3_00,code,T3,CT3_00,original,"[0, 1, 2, 3]",Leo A.
+CT3_01,code,T3,CT3_01,original,"[0, 1, 2, 3]",Gus W.
+CT3_02,code,T3,CT3_02,original,"[0, 1, 2, 3]",Leo S.
+CT3_03,code,T3,CT3_03,original,"[0, 1, 2, 3]",Zed T.
+CT3_04,code,T3,CT3_04,original,"[0, 1, 2, 3]",Gus T.
+CT3_05,code,T3,CT3_05,original,"[0, 1, 2, 3]",Eko L.
+CT3_06,code,T3,CT3_06,original,"[0, 1, 2, 3]",Sami A.
+CT3_07,code,T3,CT3_07,original,"[0, 1, 2, 3]",Sami W.
+CT3_c00,code,T3,CT3_07,renamed,"[0, 1, 2, 3]",Nico S.
+CT3_c01,code,T3,CT3_06,renamed,"[0, 1, 2, 3]",Fara D.
+CT3_c02,code,T3,CT3_01,renamed,"[0, 1, 2, 3]",Vic D.
+CT3_c03,code,T3,CT3_00,reordered,"[0, 1, 2, 3]",Gus N.
+CT3_c04,code,T3,CT3_04,reordered,"[0, 1, 2, 3]",Fara M.
+CT3_c05,code,T3,CT3_01,reordered,"[0, 1, 2, 3]",Fara C.
+CT3_c06,code,T3,CT3_01,partial,"[2, 3]",Uma V.
+CT3_c07,code,T3,CT3_07,partial,"[1, 3]",Juno J.

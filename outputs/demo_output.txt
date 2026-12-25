@@ -1,0 +1,69 @@
+calibration: seed=7 essays=72 code=48 -> /home/user/portofolio/harian/2026-12-25/assignment-similarity-checker/data/calibration
+test: seed=42 essays=72 code=48 -> /home/user/portofolio/harian/2026-12-25/assignment-similarity-checker/data/test
+
+== Essay metrics (test split, all pairs) ==
+            method  threshold  precision  recall     f1  roc_auc
+winnow_containment     0.1818     1.0000  0.9815 0.9907   1.0000
+    winnow_jaccard     0.0560     1.0000  1.0000 1.0000   1.0000
+   minhash_jaccard     0.0938     1.0000  1.0000 1.0000   1.0000
+      tfidf_cosine     0.4790     1.0000  0.9815 0.9907   1.0000
+ winnow_no_filters     0.4522     0.8154  0.9815 0.8908   0.9995
+
+== Essay metrics (test split, same-prompt pairs only) ==
+            method  threshold  precision  recall     f1  roc_auc
+winnow_containment     0.1818     1.0000  0.9815 0.9907   1.0000
+    winnow_jaccard     0.0560     1.0000  1.0000 1.0000   1.0000
+   minhash_jaccard     0.0938     1.0000  1.0000 1.0000   1.0000
+      tfidf_cosine     0.4790     1.0000  0.9815 0.9907   0.9999
+ winnow_no_filters     0.4522     0.8154  0.9815 0.8908   0.9979
+
+== Code metrics (test split, all pairs) ==
+            method  threshold  precision  recall     f1  roc_auc
+ code_token_winnow     0.7738     0.9524  0.6667 0.7843   0.9900
+code_ast_functions     1.0000     1.0000  0.6667 0.8000   0.9988
+     code_combined     0.5100     0.8387  0.8667 0.8525   0.9984
+ code_raw_baseline     0.1600     0.4889  0.7333 0.5867   0.9711
+
+== Code metrics (test split, same-prompt pairs only) ==
+            method  threshold  precision  recall     f1  roc_auc
+ code_token_winnow     0.7738     0.9524  0.6667 0.7843   0.9668
+code_ast_functions     1.0000     1.0000  0.6667 0.8000   0.9960
+     code_combined     0.5100     0.8387  0.8667 0.8525   0.9946
+ code_raw_baseline     0.1600     0.4889  0.7333 0.5867   0.9040
+
+== Flag rate by pair kind: essays (winnow_containment) ==
+                   kind  pairs  flagged  flag_rate
+       different_prompt   1944        0     0.0000
+independent_same_prompt    558        0     0.0000
+             paraphrase     12       12     1.0000
+     paraphrase+partial      6        5     0.8333
+    paraphrase+verbatim      4        4     1.0000
+                partial     15       15     1.0000
+       partial+verbatim      5        5     1.0000
+               verbatim     12       12     1.0000
+
+== Flag rate by pair kind: code (code_combined) ==
+                   kind  pairs  flagged  flag_rate
+       different_prompt    768        0     0.0000
+independent_same_prompt    330        5     0.0152
+                partial      6        3     0.5000
+        partial+renamed      3        2     0.6667
+      partial+reordered      1        1     1.0000
+                renamed      9        9     1.0000
+      renamed+reordered      2        2     1.0000
+              reordered      9        9     1.0000
+
+== MinHash LSH candidate generation (essays) ==
+{
+  "bands": 64,
+  "rows": 2,
+  "approx_jaccard_threshold": 0.125,
+  "total_pairs": 2556,
+  "candidate_pairs": 66,
+  "candidate_fraction": 0.0258,
+  "positive_pairs": 54,
+  "positives_in_candidates": 52,
+  "candidate_recall": 0.963
+}
+
+Outputs written to /home/user/portofolio/harian/2026-12-25/assignment-similarity-checker/outputs  (2.7s)

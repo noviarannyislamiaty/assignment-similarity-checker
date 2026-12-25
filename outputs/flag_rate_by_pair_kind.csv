@@ -1,0 +1,17 @@
+kind,pairs,flagged,flag_rate,domain,method
+different_prompt,1944,0,0.0,essay,winnow_containment
+independent_same_prompt,558,0,0.0,essay,winnow_containment
+paraphrase,12,12,1.0,essay,winnow_containment
+paraphrase+partial,6,5,0.8333,essay,winnow_containment
+paraphrase+verbatim,4,4,1.0,essay,winnow_containment
+partial,15,15,1.0,essay,winnow_containment
+partial+verbatim,5,5,1.0,essay,winnow_containment
+verbatim,12,12,1.0,essay,winnow_containment
+different_prompt,768,0,0.0,code,code_combined
+independent_same_prompt,330,5,0.0152,code,code_combined
+partial,6,3,0.5,code,code_combined
+partial+renamed,3,2,0.6667,code,code_combined
+partial+reordered,1,1,1.0,code,code_combined
+renamed,9,9,1.0,code,code_combined
+renamed+reordered,2,2,1.0,code,code_combined
+reordered,9,9,1.0,code,code_combined

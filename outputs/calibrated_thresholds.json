@@ -1,0 +1,11 @@
+{
+  "winnow_containment": 0.1818,
+  "winnow_jaccard": 0.056,
+  "minhash_jaccard": 0.0938,
+  "tfidf_cosine": 0.479,
+  "winnow_no_filters": 0.4522,
+  "code_token_winnow": 0.7738,
+  "code_ast_functions": 1.0,
+  "code_combined": 0.51,
+  "code_raw_baseline": 0.16
+}

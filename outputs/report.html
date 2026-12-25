@@ -1,0 +1,675 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Orchid Valley College (fictional) - similarity evidence report (synthetic demo)</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#191919;margin:24px;max-width:1300px}
+h1{font-size:22px;margin-bottom:4px} h2{font-size:18px;margin-top:36px;border-bottom:1px solid #ddd;padding-bottom:4px}
+h3{font-size:15px;margin:24px 0 6px}
+.note{background:#fff7e6;border:1px solid #f2a600;padding:10px 14px;border-radius:6px;margin:12px 0}
+.meta{color:#666;font-size:13px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.doc{border:1px solid #ddd;border-radius:6px;padding:10px;font-size:13px;line-height:1.5;white-space:pre-wrap;max-height:420px;overflow:auto}
+pre.doc{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px}
+.hit{background:#ffe3cf;display:inline-block;width:100%}
+.ln{color:#999;user-select:none}
+mark{border-radius:3px;padding:0 1px} .m0{background:#ffd8bf}.m1{background:#cce3fd}.m2{background:#c7f0e4}
+.m3{background:#fde9b5}.m4{background:#fbd5e5}.m5{background:#ded6fa}
+table{border-collapse:collapse;font-size:13px} td,th{border:1px solid #ddd;padding:4px 8px;text-align:right}
+th{background:#f5f5f5} td:first-child,th:first-child{text-align:left}
+</style></head><body>
+<h1>Orchid Valley College (fictional) - similarity evidence report (synthetic demo)</h1>
+<div class="note">These scores are <b>evidence for a human review, not an accusation</b>. High similarity can have innocent causes (shared sources, group work that was allowed, common phrasing, starter code). Always read both submissions and talk to the student before drawing any conclusion.</div>
+<h3>Essay metrics (test split, all pairs)</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>method</th>
+      <th>threshold</th>
+      <th>precision</th>
+      <th>recall</th>
+      <th>f1</th>
+      <th>roc_auc</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>winnow_containment</td>
+      <td>0.182</td>
+      <td>1.000</td>
+      <td>0.982</td>
+      <td>0.991</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>winnow_jaccard</td>
+      <td>0.056</td>
+      <td>1.000</td>
+      <td>1.000</td>
+      <td>1.000</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>minhash_jaccard</td>
+      <td>0.094</td>
+      <td>1.000</td>
+      <td>1.000</td>
+      <td>1.000</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>tfidf_cosine</td>
+      <td>0.479</td>
+      <td>1.000</td>
+      <td>0.982</td>
+      <td>0.991</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>winnow_no_filters</td>
+      <td>0.452</td>
+      <td>0.815</td>
+      <td>0.982</td>
+      <td>0.891</td>
+      <td>1.000</td>
+    </tr>
+  </tbody>
+</table><h3>Code metrics (test split, all pairs)</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>method</th>
+      <th>threshold</th>
+      <th>precision</th>
+      <th>recall</th>
+      <th>f1</th>
+      <th>roc_auc</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>code_token_winnow</td>
+      <td>0.774</td>
+      <td>0.952</td>
+      <td>0.667</td>
+      <td>0.784</td>
+      <td>0.990</td>
+    </tr>
+    <tr>
+      <td>code_ast_functions</td>
+      <td>1.000</td>
+      <td>1.000</td>
+      <td>0.667</td>
+      <td>0.800</td>
+      <td>0.999</td>
+    </tr>
+    <tr>
+      <td>code_combined</td>
+      <td>0.510</td>
+      <td>0.839</td>
+      <td>0.867</td>
+      <td>0.853</td>
+      <td>0.998</td>
+    </tr>
+    <tr>
+      <td>code_raw_baseline</td>
+      <td>0.160</td>
+      <td>0.489</td>
+      <td>0.733</td>
+      <td>0.587</td>
+      <td>0.971</td>
+    </tr>
+  </tbody>
+</table><h3>Essay flag rate by pair kind</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>kind</th>
+      <th>pairs</th>
+      <th>flagged</th>
+      <th>flag_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>different_prompt</td>
+      <td>1944</td>
+      <td>0</td>
+      <td>0.000</td>
+    </tr>
+    <tr>
+      <td>independent_same_prompt</td>
+      <td>558</td>
+      <td>0</td>
+      <td>0.000</td>
+    </tr>
+    <tr>
+      <td>paraphrase</td>
+      <td>12</td>
+      <td>12</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>paraphrase+partial</td>
+      <td>6</td>
+      <td>5</td>
+      <td>0.833</td>
+    </tr>
+    <tr>
+      <td>paraphrase+verbatim</td>
+      <td>4</td>
+      <td>4</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>partial</td>
+      <td>15</td>
+      <td>15</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>partial+verbatim</td>
+      <td>5</td>
+      <td>5</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>verbatim</td>
+      <td>12</td>
+      <td>12</td>
+      <td>1.000</td>
+    </tr>
+  </tbody>
+</table><h3>Code flag rate by pair kind</h3><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>kind</th>
+      <th>pairs</th>
+      <th>flagged</th>
+      <th>flag_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>different_prompt</td>
+      <td>768</td>
+      <td>0</td>
+      <td>0.000</td>
+    </tr>
+    <tr>
+      <td>independent_same_prompt</td>
+      <td>330</td>
+      <td>5</td>
+      <td>0.015</td>
+    </tr>
+    <tr>
+      <td>partial</td>
+      <td>6</td>
+      <td>3</td>
+      <td>0.500</td>
+    </tr>
+    <tr>
+      <td>partial+renamed</td>
+      <td>3</td>
+      <td>2</td>
+      <td>0.667</td>
+    </tr>
+    <tr>
+      <td>partial+reordered</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>renamed</td>
+      <td>9</td>
+      <td>9</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>renamed+reordered</td>
+      <td>2</td>
+      <td>2</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>reordered</td>
+      <td>9</td>
+      <td>9</td>
+      <td>1.000</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Essays: highest-scoring pairs</h2><p class='meta'>Ground truth (synthetic): <b>verbatim</b></p>
+<h3>EP3_05 vs EP3_c02</h3>
+<div class="meta">winnow containment 1.000 | TF-IDF cosine
+0.986 | MinHash Jaccard 0.953 |
+3 aligned passages | highlighted share A 68%, B 67%</div>
+<div class="meta">Offsets: #1: A[420:845] ~ B[427:855] (69 words), #2: A[969:1003] ~ B[979:1013] (5 words), #3: A[1120:2044] ~ B[1130:2058] (146 words)</div>
+<div class="pair"><div class="doc">Student: Vic A.
+Orchid Valley College (fictional) - Writing 101. Assignment 3: Do urban gardens improve community health? Write between three and five paragraphs. In your essay, describe the current situation in a town or city you know, explain at least two benefits and one drawback, and suggest one realistic step that local leaders could take next year. Support every claim with evidence and cite your sources at the <mark class="m0" title="match 1">end of the essay.
+
+My own experience shows that local volunteers improve urban gardens more than compost bins. In addition, physical activity can shape many residents in the long run. As a result, compost bins can shape many residents in the future. A survey of workers suggested that food prices reduce local volunteers every year. Moreover, empty lots can affect the community every year. As Ines Valcourt (fictional) wrote</mark>, &quot;Soil shared between neighbours grows more than food, it grows the habit of looking after one another every single week.&quot; <mark class="m1" title="match 2">As Ines Valcourt (fictional) wrote</mark>, &quot;A garden on an empty lot turns a place people avoid into a place people visit with their children after school.&quot;
+
+<mark class="m2" title="match 3">My own experience shows that school children reduce mental rest more than green space. The link between mental rest and urban gardens is common for many residents. My own experience shows that neighbours help fresh vegetables more than the harvest. Some critics say neighbours are too rare, yet they still protect workers.
+
+My own experience shows that neighbours replace food prices more than local volunteers. The link between raised beds and neighbours is large for families. Many writers argue that school children will strengthen the government, but the evidence is large.
+
+Without the harvest, families would find it serious to change green space. Many writers argue that urban gardens will increase researchers, but the evidence is clear. When the community talk about green space, they often mention urban gardens and school children. If the community invest in green space, they may affect school children over time</mark>.
+</div><div class="doc">Student: Ivo  G .
+Orchid Valley College (fictional) - Writing 101 . Assignment 3: Do urban gardens improve community health? Write between three and five paragraphs. IN your essay , describe the current situation in a town or city  you know , explain at least two benefits and one drawback , and suggest one realistic step that local LEADERS could take next year. Support every claim with evidence and cite your sources AT the <mark class="m0" title="match 1">end of the essay.
+
+My own experience shows that local volunteers improve urban gardens more than compost bins.  In addition, physical  activity can shape many residents in the long run. As a result, compost bins can shape many residents in the  future. A survey of workers suggested that food prices reduce local volunteers every year. Moreover, empty lots can affect the community every year. As Ines Valcourt (fictional) WROTE</mark>, &quot;Soil shared between neighbours grows more THAN food, IT grows the habit of looking after one another every single week.&quot; <mark class="m1" title="match 2">As Ines Valcourt (fictional) wrote</mark>, &quot;A garden on an empty lot turns a place people avoid into a place people visit with their children after school.&quot;
+
+<mark class="m2" title="match 3">My own experience shows that school children reduce mental rest MORE than green space. The link between mental rest and urban gardens is common for many residents. My own experience shows that neighbours  help fresh VEGETABLES more than the harvest. Some critics say neighbours are too rare, yet they still protect workers.
+
+My own experience shows that  neighbours replace food prices more THAN local volunteers. The link between raised beds and neighbours is large for families. Many writers argue that school children will strengthen the government, but THE evidence is large.
+
+Without the harvest, families would find it serious to change green space. Many writers argue that urban gardens will increase researchers, but the evidence is CLEAR. When the community talk about green space, they often mention urban gardens and SCHOOL children. If the community invest in green  space, they may affect  school children over time</mark>.
+</div></div>
+<p class='meta'>Ground truth (synthetic): <b>paraphrase</b></p>
+<h3>EP1_07 vs EP1_c04</h3>
+<div class="meta">winnow containment 0.614 | TF-IDF cosine
+0.769 | MinHash Jaccard 0.391 |
+10 aligned passages | highlighted share A 51%, B 50%</div>
+<div class="meta">Offsets: #1: A[430:493] ~ B[430:493] (12 words), #2: A[513:586] ~ B[512:585] (13 words), #3: A[592:657] ~ B[593:658] (13 words), #4: A[687:728] ~ B[693:734] (6 words), #5: A[876:951] ~ B[889:964] (13 words), #6: A[962:1150] ~ B[986:1174] (32 words), #7: A[1183:1328] ~ B[1213:1358] (25 words), #8: A[1337:1361] ~ B[1365:1389] (5 words) ... +2 more</div>
+<div class="pair"><div class="doc">Student: Ivo E.
+Orchid Valley College (fictional) - Writing 101. Assignment 1: How can renewable energy change life in small towns? Write between three and five paragraphs. In your essay, describe the current situation in a town or city you know, explain at least two benefits and one drawback, and suggest one realistic step that local leaders could take next year. Support every claim with evidence and cite your sources at the <mark class="m0" title="match 1">end of the essay.
+
+Many writers argue that the school roof will</mark> increase families, <mark class="m1" title="match 2">but the evidence is rare. If visitors invest in battery storage, they may</mark> help <mark class="m2" title="match 3">heat pumps in the long run. Some critics say solar panels are too</mark> strong, yet they still limit <mark class="m3" title="match 4">people. As Mara Ellison (fictional) wrote</mark>, &quot;A town that makes its own power writes its own future, because every panel on a roof is a small vote for independence.&quot;
+
+My own experience shows <mark class="m4" title="match 5">that community funds strengthen power cuts more than the school roof. It is</mark> also rare <mark class="m5" title="match 6">that the school roof encourage the way local leaders think about the local grid. Some critics say the town council are too careful, yet they still affect the government.
+
+My own experience</mark> shows that wind turbines create <mark class="m0" title="match 7">the local grid more than rooftop systems. A survey of local leaders suggested that the school roof support small businesses after a few months. I</mark> believe <mark class="m1" title="match 8">that the school roof are</mark> rare because <mark class="m2" title="match 9">they encourage the town council. When</mark> people talk about small <mark class="m3" title="match 10">businesses, they often mention rooftop systems and power cuts</mark>.
+</div><div class="doc">Student: Xia B.
+Orchid Valley College (fictional) - Writing 101. Assignment 1: How can renewable energy change life in small towns? Write between three and five paragraphs. In your essay, describe the current situation in a town or city you know, explain at least two benefits and one drawback, and suggest one realistic step that local leaders could take next year. Support every claim with evidence and cite your sources at the <mark class="m0" title="match 1">end of the essay.
+
+Many writers argue that the school roof will</mark> raise households, <mark class="m1" title="match 2">but the evidence is rare. If visitors invest in battery storage, they may</mark> assist <mark class="m2" title="match 3">heat pumps in the long run. Some critics say solar panels are too</mark> powerful, yet they still restrict <mark class="m3" title="match 4">people. As Mara Ellison (fictional) wrote</mark>, &quot;A town that makes its own power writes its own future, because every panel on a roof is a small vote for independence.&quot;
+
+My own experience demonstrates <mark class="m4" title="match 5">that community funds strengthen power cuts more than the school roof. It is</mark> additionally unusual <mark class="m5" title="match 6">that the school roof encourage the way local leaders think about the local grid. Some critics say the town council are too careful, yet they still affect the government.
+
+My own experience</mark> demonstrates that wind turbines build <mark class="m0" title="match 7">the local grid more than rooftop systems. A survey of local leaders suggested that the school roof support small businesses after a few months. I</mark> think <mark class="m1" title="match 8">that the school roof are</mark> unusual since <mark class="m2" title="match 9">they encourage the town council. When</mark> individuals talk about little <mark class="m3" title="match 10">businesses, they often mention rooftop systems and power cuts</mark>.
+</div></div>
+<p class='meta'>Ground truth (synthetic): <b>partial</b></p>
+<h3>EP3_06 vs EP3_c06</h3>
+<div class="meta">winnow containment 0.725 | TF-IDF cosine
+0.800 | MinHash Jaccard 0.438 |
+4 aligned passages | highlighted share A 45%, B 44%</div>
+<div class="meta">Offsets: #1: A[420:467] ~ B[420:467] (9 words), #2: A[855:1223] ~ B[922:1290] (58 words), #3: A[1347:1381] ~ B[771:805] (5 words), #4: A[1498:1917] ~ B[1565:1984] (65 words)</div>
+<div class="pair"><div class="doc">Student: Ivo P.
+Orchid Valley College (fictional) - Writing 101. Assignment 3: Do urban gardens improve community health? Write between three and five paragraphs. In your essay, describe the current situation in a town or city you know, explain at least two benefits and one drawback, and suggest one realistic step that local leaders could take next year. Support every claim with evidence and cite your sources at the <mark class="m0" title="match 1">end of the essay.
+
+My own experience shows that</mark> empty lots change raised beds more than mental rest. If researchers invest in school children, they may shape physical activity today. If workers invest in school children, they may limit rainwater barrels in the long run. Without physical activity, people would find it modern to help urban gardens. As a result, a rare plan for raised beds could increase green space in recent years.
+
+<mark class="m1" title="match 2">Without neighbours, visitors would find it common to improve rainwater barrels. I believe that the harvest are common because they strengthen local volunteers. One serious reason is that physical activity limit the daily routine of visitors. For example, it is expensive to see how school children create the harvest in the long run. As Ines Valcourt (fictional) wrote</mark>, &quot;Soil shared between neighbours grows more than food, it grows the habit of looking after one another every single week.&quot; <mark class="m2" title="match 3">As Ines Valcourt (fictional) wrote</mark>, &quot;A garden on an empty lot turns a place people avoid into a place people visit with their children after school.&quot;
+
+<mark class="m3" title="match 4">Without green space, workers would find it modern to create school children. The link between local volunteers and rainwater barrels is common for the community. Many writers argue that raised beds will increase visitors, but the evidence is small. My own experience shows that neighbours improve fresh vegetables more than mental rest. Without mental rest, young people would find it helpful to limit physical activity</mark>.
+</div><div class="doc">Student: Gus C.
+Orchid Valley College (fictional) - Writing 101. Assignment 3: Do urban gardens improve community health? Write between three and five paragraphs. In your essay, describe the current situation in a town or city you know, explain at least two benefits and one drawback, and suggest one realistic step that local leaders could take next year. Support every claim with evidence and cite your sources at the <mark class="m0" title="match 1">end of the essay.
+
+My own experience shows that</mark> school children encourage neighbours more than urban gardens. In addition, a modern plan for green space could change mental rest in the long run. If researchers invest in neighbours, they may protect fresh vegetables today. I believe that empty lots are strong because they increase rainwater barrels. <mark class="m2" title="match 3">As Ines Valcourt (fictional) wrote</mark>, &quot;A garden on an empty lot turns a place people avoid into a place people visit with their children after school.&quot;
+
+<mark class="m1" title="match 2">Without neighbours, visitors would find it common to improve rainwater barrels. I believe that the harvest are common because they strengthen local volunteers. One serious reason is that physical activity limit the daily routine of visitors. For example, it is expensive to see how school children create the harvest in the long run. As Ines Valcourt (fictional) wrote</mark>, &quot;Soil shared between neighbours grows more than food, it grows the habit of looking after one another every single week.&quot; As Ines Valcourt (fictional) wrote, &quot;A garden on an empty lot turns a place people avoid into a place people visit with their children after school.&quot;
+
+<mark class="m3" title="match 4">Without green space, workers would find it modern to create school children. The link between local volunteers and rainwater barrels is common for the community. Many writers argue that raised beds will increase visitors, but the evidence is small. My own experience shows that neighbours improve fresh vegetables more than mental rest. Without mental rest, young people would find it helpful to limit physical activity</mark>.
+</div></div>
+<p class='meta'>Ground truth (synthetic): <b>independent_same_prompt</b></p>
+<h3>EP1_01 vs EP1_07</h3>
+<div class="meta">winnow containment 0.133 | TF-IDF cosine
+0.440 | MinHash Jaccard 0.023 |
+7 aligned passages | highlighted share A 9%, B 15%</div>
+<div class="meta">Offsets: #1: A[528:556] ~ B[852:880] (5 words), #2: A[805:840] ~ B[551:586] (6 words), #3: A[1351:1389] ~ B[1449:1487] (6 words), #4: A[1445:1479] ~ B[1307:1341] (7 words), #5: A[1966:1993] ~ B[449:476] (5 words), #6: A[2038:2066] ~ B[513:541] (6 words), #7: A[2200:2233] ~ B[695:728] (5 words)</div>
+<div class="pair"><div class="doc">Student: Sami P.
+Orchid Valley College (fictional) - Writing 101. Assignment 1: How can renewable energy change life in small towns? Write between three and five paragraphs. In your essay, describe the current situation in a town or city you know, explain at least two benefits and one drawback, and suggest one realistic step that local leaders could take next year. Support every claim with evidence and cite your sources at the end of the essay.
+
+One useful reason is that energy bills support the daily routine of families. <mark class="m0" title="match 1">My own experience shows that</mark> the local grid limit the school roof more than clean electricity. Some critics say farmers are too important, yet they still replace families. It is also simple that clean electricity shape the way visitors think about rooftop systems.
+
+If workers <mark class="m1" title="match 2">invest in battery storage, they may</mark> support small businesses during winter. Many writers argue that rooftop systems will strengthen researchers, but the evidence is important. Without solar panels, young people would find it useful to reduce wind turbines. I believe that heat pumps are common because they strengthen farmers. Finally, a serious plan for the local grid could shape battery storage during winter.
+
+Moreover, it is rare to see how the town council affect clean electricity during winter. When researchers talk about wind turbines, <mark class="m2" title="match 3">they often mention rooftop systems and</mark> solar panels. However, wind turbines can reduce people <mark class="m3" title="match 4">after a few months. I believe that</mark> small businesses are common because they reduce energy bills. When the government talk about the school roof, they often mention farmers and the town council.
+
+The link between farmers and heat pumps is modern for many residents. When the community talk about energy bills, they often mention community funds and small businesses. Without energy bills, workers would find it useful to support wind turbines. I believe that the school roof are helpful because they affect energy bills.
+
+<mark class="m4" title="match 5">Many writers argue that the</mark> town council will strengthen local leaders, <mark class="m5" title="match 6">but the evidence is rare. If</mark> local leaders invest in heat pumps, they may change the school roof during winter. However, power cuts can create people every year. <mark class="m0" title="match 7">As Mara Ellison (fictional) wrote</mark>, &quot;A town that makes its own power writes its own future, because every panel on a roof is a small vote for independence.&quot;
+</div><div class="doc">Student: Ivo E.
+Orchid Valley College (fictional) - Writing 101. Assignment 1: How can renewable energy change life in small towns? Write between three and five paragraphs. In your essay, describe the current situation in a town or city you know, explain at least two benefits and one drawback, and suggest one realistic step that local leaders could take next year. Support every claim with evidence and cite your sources at the end of the essay.
+
+<mark class="m4" title="match 5">Many writers argue that the</mark> school roof will increase families, <mark class="m5" title="match 6">but the evidence is rare. If</mark> visitors <mark class="m1" title="match 2">invest in battery storage, they may</mark> help heat pumps in the long run. Some critics say solar panels are too strong, yet they still limit people. <mark class="m0" title="match 7">As Mara Ellison (fictional) wrote</mark>, &quot;A town that makes its own power writes its own future, because every panel on a roof is a small vote for independence.&quot;
+
+<mark class="m0" title="match 1">My own experience shows that</mark> community funds strengthen power cuts more than the school roof. It is also rare that the school roof encourage the way local leaders think about the local grid. Some critics say the town council are too careful, yet they still affect the government.
+
+My own experience shows that wind turbines create the local grid more than rooftop systems. A survey of local leaders suggested that the school roof support small businesses <mark class="m3" title="match 4">after a few months. I believe that</mark> the school roof are rare because they encourage the town council. When people talk about small businesses, <mark class="m2" title="match 3">they often mention rooftop systems and</mark> power cuts.
+</div></div>
+<h2>Python code: highest-scoring pairs</h2><p class='meta'>Ground truth (synthetic): <b>renamed</b></p>
+<h3>CT1_00 vs CT1_c02</h3>
+<div class="meta">normalised-token winnow 1.000 | AST function match
+1.000 | combined 1.000 | raw-token baseline
+0.216</div>
+<div class="pair"><pre class="doc"><span><span class="ln">  1</span> # Orchid Valley College (fictional) - CS 110, Grade statistics</span>
+<span><span class="ln">  2</span> # Student: Hana E.</span>
+<span><span class="ln">  3</span> </span>
+<span><span class="ln">  4</span> </span>
+<span class="hit"><span class="ln">  5</span> def get_mean(arr):</span>
+<span class="hit"><span class="ln">  6</span>     # based on lecture notes</span>
+<span class="hit"><span class="ln">  7</span>     &quot;&quot;&quot;Compute it.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln">  8</span>     assert arr is not None</span>
+<span class="hit"><span class="ln">  9</span>     return sum(arr) / len(arr) if arr else 0.0</span>
+<span><span class="ln"> 10</span> </span>
+<span><span class="ln"> 11</span> </span>
+<span class="hit"><span class="ln"> 12</span> def middle_value(arr):</span>
+<span class="hit"><span class="ln"> 13</span>     assert arr is not None</span>
+<span class="hit"><span class="ln"> 14</span>     s = sorted(arr)</span>
+<span class="hit"><span class="ln"> 15</span>     half = len(s) // 2</span>
+<span class="hit"><span class="ln"> 16</span>     if len(s) % 2 == 0:</span>
+<span class="hit"><span class="ln"> 17</span>         return (s[half - 1] + s[half]) / 2</span>
+<span class="hit"><span class="ln"> 18</span>     return s[half]</span>
+<span><span class="ln"> 19</span> </span>
+<span><span class="ln"> 20</span> </span>
+<span class="hit"><span class="ln"> 21</span> def grade_of(score):</span>
+<span class="hit"><span class="ln"> 22</span>     for cut, grade in [(85, &#x27;A&#x27;), (70, &#x27;B&#x27;), (55, &#x27;C&#x27;)]:</span>
+<span class="hit"><span class="ln"> 23</span>         if score &gt;= cut:</span>
+<span class="hit"><span class="ln"> 24</span>             return grade</span>
+<span class="hit"><span class="ln"> 25</span>     # based on lecture notes</span>
+<span class="hit"><span class="ln"> 26</span>     answer = &#x27;D&#x27;</span>
+<span class="hit"><span class="ln"> 27</span>     return answer</span>
+<span><span class="ln"> 28</span> </span>
+<span><span class="ln"> 29</span> </span>
+<span class="hit"><span class="ln"> 30</span> def build_report(who, arr):</span>
+<span class="hit"><span class="ln"> 31</span>     &quot;&quot;&quot;Lab exercise function.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 32</span>     if who is None:</span>
+<span class="hit"><span class="ln"> 33</span>         return None</span>
+<span class="hit"><span class="ln"> 34</span>     result_ = &#x27;&#x27;</span>
+<span class="hit"><span class="ln"> 35</span>     for idx in range(len(who)):</span>
+<span class="hit"><span class="ln"> 36</span>         # TODO: tidy up</span>
+<span class="hit"><span class="ln"> 37</span>         result_ += who[idx] + &#x27;: &#x27; + str(arr[idx]) + &#x27; &#x27; + grade_of(arr[idx]) + &#x27;\n&#x27;</span>
+<span class="hit"><span class="ln"> 38</span>     return result_ + &#x27;mean &#x27; + str(round(get_mean(arr), 1))</span></pre><pre class="doc"><span><span class="ln">  1</span> # Orchid Valley College (fictional) - CS 110, Grade statistics</span>
+<span><span class="ln">  2</span> # Student: Vic B.</span>
+<span><span class="ln">  3</span> </span>
+<span><span class="ln">  4</span> </span>
+<span class="hit"><span class="ln">  5</span> def average(lst):</span>
+<span class="hit"><span class="ln">  6</span>     assert lst is not None</span>
+<span class="hit"><span class="ln">  7</span>     # compute the value</span>
+<span class="hit"><span class="ln">  8</span>     return sum(lst) / len(lst) if lst else 0.0</span>
+<span><span class="ln">  9</span> </span>
+<span><span class="ln"> 10</span> </span>
+<span class="hit"><span class="ln"> 11</span> def get_median(lst):</span>
+<span class="hit"><span class="ln"> 12</span>     &quot;&quot;&quot;Does the main work.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 13</span>     assert lst is not None</span>
+<span class="hit"><span class="ln"> 14</span>     tmp = sorted(lst)</span>
+<span class="hit"><span class="ln"> 15</span>     mid = len(tmp) // 2</span>
+<span class="hit"><span class="ln"> 16</span>     if len(tmp) % 2 == 0:</span>
+<span class="hit"><span class="ln"> 17</span>         return (tmp[mid - 1] + tmp[mid]) / 2</span>
+<span class="hit"><span class="ln"> 18</span>     return tmp[mid]</span>
+<span><span class="ln"> 19</span> </span>
+<span><span class="ln"> 20</span> </span>
+<span class="hit"><span class="ln"> 21</span> def grade_of(value):</span>
+<span class="hit"><span class="ln"> 22</span>     &quot;&quot;&quot;Helper for the assignment.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 23</span>     for cut, grade in [(85, &#x27;A&#x27;), (70, &#x27;B&#x27;), (55, &#x27;C&#x27;)]:</span>
+<span class="hit"><span class="ln"> 24</span>         if value &gt;= cut:</span>
+<span class="hit"><span class="ln"> 25</span>             return grade</span>
+<span class="hit"><span class="ln"> 26</span>     answer = &#x27;D&#x27;</span>
+<span class="hit"><span class="ln"> 27</span>     return answer</span>
+<span><span class="ln"> 28</span> </span>
+<span><span class="ln"> 29</span> </span>
+<span class="hit"><span class="ln"> 30</span> def report(people, lst):</span>
+<span class="hit"><span class="ln"> 31</span>     &quot;&quot;&quot;Return the result.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 32</span>     if people is None:</span>
+<span class="hit"><span class="ln"> 33</span>         return None</span>
+<span class="hit"><span class="ln"> 34</span>     out = &#x27;&#x27;</span>
+<span class="hit"><span class="ln"> 35</span>     for pos in range(len(people)):</span>
+<span class="hit"><span class="ln"> 36</span>         # simple approach</span>
+<span class="hit"><span class="ln"> 37</span>         out += people[pos] + &#x27;: &#x27; + str(lst[pos]) + &#x27; &#x27; + grade_of(lst[pos]) + &#x27;\n&#x27;</span>
+<span class="hit"><span class="ln"> 38</span>     return out + &#x27;mean &#x27; + str(round(average(lst), 1))</span></pre></div>
+<p class='meta'>Ground truth (synthetic): <b>reordered</b></p>
+<h3>CT1_07 vs CT1_c05</h3>
+<div class="meta">normalised-token winnow 0.938 | AST function match
+1.000 | combined 0.969 | raw-token baseline
+0.230</div>
+<div class="pair"><pre class="doc"><span><span class="ln">  1</span> # Orchid Valley College (fictional) - CS 110, Grade statistics</span>
+<span><span class="ln">  2</span> # Student: Dina J.</span>
+<span><span class="ln">  3</span> </span>
+<span><span class="ln">  4</span> </span>
+<span class="hit"><span class="ln">  5</span> def get_mean(marks):</span>
+<span class="hit"><span class="ln">  6</span>     # step one</span>
+<span class="hit"><span class="ln">  7</span>     &quot;&quot;&quot;Compute it.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln">  8</span>     answer = sum(marks) / len(marks) if marks else 0.0</span>
+<span class="hit"><span class="ln">  9</span>     return answer</span>
+<span><span class="ln"> 10</span> </span>
+<span><span class="ln"> 11</span> </span>
+<span class="hit"><span class="ln"> 12</span> def middle_value(marks):</span>
+<span class="hit"><span class="ln"> 13</span>     s = list(marks)</span>
+<span class="hit"><span class="ln"> 14</span>     s.sort()</span>
+<span class="hit"><span class="ln"> 15</span>     while len(s) &gt; 2:</span>
+<span class="hit"><span class="ln"> 16</span>         s = s[1:-1]</span>
+<span class="hit"><span class="ln"> 17</span>     answer = sum(s) / len(s)</span>
+<span class="hit"><span class="ln"> 18</span>     return answer</span>
+<span><span class="ln"> 19</span> </span>
+<span><span class="ln"> 20</span> </span>
+<span><span class="ln"> 21</span> # edge case handled below</span>
+<span class="hit"><span class="ln"> 22</span> def letter_grade(pts):</span>
+<span class="hit"><span class="ln"> 23</span>     assert pts is not None</span>
+<span class="hit"><span class="ln"> 24</span>     cutoffs = {&#x27;A&#x27;: 85, &#x27;B&#x27;: 70, &#x27;C&#x27;: 55}</span>
+<span class="hit"><span class="ln"> 25</span>     best = &#x27;D&#x27;</span>
+<span class="hit"><span class="ln"> 26</span>     for letter_ in sorted(cutoffs, key=cutoffs.get):</span>
+<span class="hit"><span class="ln"> 27</span>         if pts &gt;= cutoffs[letter_]:</span>
+<span class="hit"><span class="ln"> 28</span>             # returns the result</span>
+<span class="hit"><span class="ln"> 29</span>             best = letter_</span>
+<span class="hit"><span class="ln"> 30</span>     return best</span>
+<span><span class="ln"> 31</span> </span>
+<span><span class="ln"> 32</span> </span>
+<span><span class="ln"> 33</span> # step one</span>
+<span class="hit"><span class="ln"> 34</span> def build_report(names, marks):</span>
+<span class="hit"><span class="ln"> 35</span>     &quot;&quot;&quot;Return the result.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 36</span>     if names is None:</span>
+<span class="hit"><span class="ln"> 37</span>         return None</span>
+<span class="hit"><span class="ln"> 38</span>     buf = []</span>
+<span class="hit"><span class="ln"> 39</span>     for student, score in zip(names, marks):</span>
+<span class="hit"><span class="ln"> 40</span>         buf.append(f&#x27;{student}: {score} ({letter_grade(score)})&#x27;)</span>
+<span class="hit"><span class="ln"> 41</span>     buf.append(f&#x27;mean={get_mean(marks):.1f} median={middle_value(marks)}&#x27;)</span>
+<span class="hit"><span class="ln"> 42</span>     return &#x27;\n&#x27;.join(buf)</span></pre><pre class="doc"><span><span class="ln">  1</span> # Orchid Valley College (fictional) - CS 110, Grade statistics</span>
+<span><span class="ln">  2</span> # Student: Zed K.</span>
+<span><span class="ln">  3</span> </span>
+<span><span class="ln">  4</span> </span>
+<span class="hit"><span class="ln">  5</span> def middle_value(marks):</span>
+<span class="hit"><span class="ln">  6</span>     ordered = list(marks)</span>
+<span class="hit"><span class="ln">  7</span>     ordered.sort()</span>
+<span class="hit"><span class="ln">  8</span>     while len(ordered) &gt; 2:</span>
+<span class="hit"><span class="ln">  9</span>         ordered = ordered[1:-1]</span>
+<span class="hit"><span class="ln"> 10</span>     answer = sum(ordered) / len(ordered)</span>
+<span class="hit"><span class="ln"> 11</span>     return answer</span>
+<span><span class="ln"> 12</span> </span>
+<span><span class="ln"> 13</span> </span>
+<span class="hit"><span class="ln"> 14</span> def letter_grade(value):</span>
+<span class="hit"><span class="ln"> 15</span>     &quot;&quot;&quot;Return the result.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 16</span>     assert value is not None</span>
+<span class="hit"><span class="ln"> 17</span>     bounds = {&#x27;A&#x27;: 85, &#x27;B&#x27;: 70, &#x27;C&#x27;: 55}</span>
+<span class="hit"><span class="ln"> 18</span>     chosen = &#x27;D&#x27;</span>
+<span class="hit"><span class="ln"> 19</span>     for g in sorted(bounds, key=bounds.get):</span>
+<span class="hit"><span class="ln"> 20</span>         if value &gt;= bounds[g]:</span>
+<span class="hit"><span class="ln"> 21</span>             chosen = g</span>
+<span class="hit"><span class="ln"> 22</span>     return chosen</span>
+<span><span class="ln"> 23</span> </span>
+<span><span class="ln"> 24</span> </span>
+<span class="hit"><span class="ln"> 25</span> def report(people, marks):</span>
+<span class="hit"><span class="ln"> 26</span>     &quot;&quot;&quot;Does the main work.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 27</span>     if people is None:</span>
+<span class="hit"><span class="ln"> 28</span>         return None</span>
+<span class="hit"><span class="ln"> 29</span>     parts_ = []</span>
+<span class="hit"><span class="ln"> 30</span>     for student, v in zip(people, marks):</span>
+<span class="hit"><span class="ln"> 31</span>         parts_.append(f&#x27;{student}: {v} ({letter_grade(v)})&#x27;)</span>
+<span class="hit"><span class="ln"> 32</span>     parts_.append(f&#x27;mean={avg(marks):.1f} median={middle_value(marks)}&#x27;)</span>
+<span class="hit"><span class="ln"> 33</span>     return &#x27;\n&#x27;.join(parts_)</span>
+<span><span class="ln"> 34</span> </span>
+<span><span class="ln"> 35</span> </span>
+<span class="hit"><span class="ln"> 36</span> def avg(marks):</span>
+<span class="hit"><span class="ln"> 37</span>     &quot;&quot;&quot;Does the main work.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 38</span>     answer = sum(marks) / len(marks) if marks else 0.0</span>
+<span class="hit"><span class="ln"> 39</span>     # returns the result</span>
+<span class="hit"><span class="ln"> 40</span>     return answer</span></pre></div>
+<p class='meta'>Ground truth (synthetic): <b>partial</b></p>
+<h3>CT2_06 vs CT2_c07</h3>
+<div class="meta">normalised-token winnow 0.613 | AST function match
+0.500 | combined 0.557 | raw-token baseline
+0.181</div>
+<div class="pair"><pre class="doc"><span><span class="ln">  1</span> # Orchid Valley College (fictional) - CS 110, Word frequency</span>
+<span><span class="ln">  2</span> # Student: Nico E.</span>
+<span><span class="ln">  3</span> </span>
+<span><span class="ln">  4</span> </span>
+<span><span class="ln">  5</span> # compute the value</span>
+<span class="hit"><span class="ln">  6</span> def clean(doc):</span>
+<span class="hit"><span class="ln">  7</span>     assert doc is not None</span>
+<span class="hit"><span class="ln">  8</span>     punct = &#x27;.,;:!?()&quot;&#x27;</span>
+<span class="hit"><span class="ln">  9</span>     doc = doc.lower()</span>
+<span class="hit"><span class="ln"> 10</span>     for letter in punct:</span>
+<span class="hit"><span class="ln"> 11</span>         # TODO: tidy up</span>
+<span class="hit"><span class="ln"> 12</span>         doc = doc.replace(letter, &#x27; &#x27;)</span>
+<span class="hit"><span class="ln"> 13</span>     return doc</span>
+<span><span class="ln"> 14</span> </span>
+<span><span class="ln"> 15</span> </span>
+<span><span class="ln"> 16</span> # compute the value</span>
+<span class="hit"><span class="ln"> 17</span> def frequencies(doc):</span>
+<span class="hit"><span class="ln"> 18</span>     &quot;&quot;&quot;Lab exercise function.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 19</span>     assert doc is not None</span>
+<span class="hit"><span class="ln"> 20</span>     hist = {}</span>
+<span class="hit"><span class="ln"> 21</span>     for tok in clean(doc).split():</span>
+<span class="hit"><span class="ln"> 22</span>         if tok in hist:</span>
+<span class="hit"><span class="ln"> 23</span>             hist[tok] += 1</span>
+<span class="hit"><span class="ln"> 24</span>         else:</span>
+<span class="hit"><span class="ln"> 25</span>             # my solution</span>
+<span class="hit"><span class="ln"> 26</span>             hist[tok] = 1</span>
+<span class="hit"><span class="ln"> 27</span>     return hist</span>
+<span><span class="ln"> 28</span> </span>
+<span><span class="ln"> 29</span> </span>
+<span class="hit"><span class="ln"> 30</span> def top(hist, limit=3):</span>
+<span class="hit"><span class="ln"> 31</span>     order = sorted(hist, key=hist.get, reverse=True)</span>
+<span><span class="ln"> 32</span>     # simple approach</span>
+<span><span class="ln"> 33</span>     answer = [(key, hist[key]) for key in order[:limit]]</span>
+<span><span class="ln"> 34</span>     return answer</span>
+<span><span class="ln"> 35</span> </span>
+<span><span class="ln"> 36</span> </span>
+<span><span class="ln"> 37</span> # my solution</span>
+<span><span class="ln"> 38</span> def format_pairs(ranking):</span>
+<span><span class="ln"> 39</span>     txt = &#x27;&#x27;</span>
+<span><span class="ln"> 40</span>     for j, (tok, temp) in enumerate(ranking, 1):</span>
+<span><span class="ln"> 41</span>         txt += str(j) + &#x27;. &#x27; + tok + &#x27; x&#x27; + str(temp) + &#x27;\n&#x27;</span>
+<span><span class="ln"> 42</span>     return txt.strip()</span></pre><pre class="doc"><span><span class="ln">  1</span> # Orchid Valley College (fictional) - CS 110, Word frequency</span>
+<span><span class="ln">  2</span> # Student: Kira T.</span>
+<span><span class="ln">  3</span> </span>
+<span><span class="ln">  4</span> </span>
+<span><span class="ln">  5</span> # my solution</span>
+<span class="hit"><span class="ln">  6</span> def normalize(doc):</span>
+<span class="hit"><span class="ln">  7</span>     &quot;&quot;&quot;Does the main work.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln">  8</span>     # compute the value</span>
+<span class="hit"><span class="ln">  9</span>     assert doc is not None</span>
+<span class="hit"><span class="ln"> 10</span>     punct = &#x27;.,;:!?()&quot;&#x27;</span>
+<span class="hit"><span class="ln"> 11</span>     doc = doc.lower()</span>
+<span class="hit"><span class="ln"> 12</span>     for ch in punct:</span>
+<span class="hit"><span class="ln"> 13</span>         doc = doc.replace(ch, &#x27; &#x27;)</span>
+<span class="hit"><span class="ln"> 14</span>     return doc</span>
+<span><span class="ln"> 15</span> </span>
+<span><span class="ln"> 16</span> </span>
+<span class="hit"><span class="ln"> 17</span> def count_words(doc):</span>
+<span class="hit"><span class="ln"> 18</span>     &quot;&quot;&quot;Helper for the assignment.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 19</span>     assert doc is not None</span>
+<span class="hit"><span class="ln"> 20</span>     freq = {}</span>
+<span class="hit"><span class="ln"> 21</span>     for tok in normalize(doc).split():</span>
+<span class="hit"><span class="ln"> 22</span>         if tok in freq:</span>
+<span class="hit"><span class="ln"> 23</span>             freq[tok] += 1</span>
+<span class="hit"><span class="ln"> 24</span>         else:</span>
+<span class="hit"><span class="ln"> 25</span>             freq[tok] = 1</span>
+<span class="hit"><span class="ln"> 26</span>     return freq</span>
+<span><span class="ln"> 27</span> </span>
+<span><span class="ln"> 28</span> </span>
+<span class="hit"><span class="ln"> 29</span> def top(freq, size=3):</span>
+<span><span class="ln"> 30</span>     # loop over the input</span>
+<span class="hit"><span class="ln"> 31</span>     if freq is None:</span>
+<span><span class="ln"> 32</span>         return None</span>
+<span class="hit"><span class="ln"> 33</span>     return sorted(freq.items(), key=lambda e: (-e[1], e[0]))[:size]</span>
+<span><span class="ln"> 34</span> </span>
+<span><span class="ln"> 35</span> </span>
+<span><span class="ln"> 36</span> # simple approach</span>
+<span class="hit"><span class="ln"> 37</span> def fmt(pairs):</span>
+<span><span class="ln"> 38</span>     # compute the value</span>
+<span class="hit"><span class="ln"> 39</span>     &quot;&quot;&quot;Helper for the assignment.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 40</span>     assert pairs is not None</span>
+<span><span class="ln"> 41</span>     return &#x27;\n&#x27;.join(f&#x27;{tok}: {deg}&#x27; for tok, deg in pairs)</span></pre></div>
+<p class='meta'>Ground truth (synthetic): <b>independent_same_prompt</b></p>
+<h3>CT1_02 vs CT1_05</h3>
+<div class="meta">normalised-token winnow 0.837 | AST function match
+0.750 | combined 0.794 | raw-token baseline
+0.188</div>
+<div class="pair"><pre class="doc"><span><span class="ln">  1</span> # Orchid Valley College (fictional) - CS 110, Grade statistics</span>
+<span><span class="ln">  2</span> # Student: Wren S.</span>
+<span><span class="ln">  3</span> </span>
+<span><span class="ln">  4</span> </span>
+<span><span class="ln">  5</span> # TODO: tidy up</span>
+<span><span class="ln">  6</span> def compute_mean(marks):</span>
+<span><span class="ln">  7</span>     if marks is None:</span>
+<span><span class="ln">  8</span>         return None</span>
+<span><span class="ln">  9</span>     k = 0</span>
+<span><span class="ln"> 10</span>     s = 0.0</span>
+<span><span class="ln"> 11</span>     j = 0</span>
+<span><span class="ln"> 12</span>     while j &lt; len(marks):</span>
+<span><span class="ln"> 13</span>         s = s + marks[j]</span>
+<span><span class="ln"> 14</span>         k += 1</span>
+<span><span class="ln"> 15</span>         j += 1</span>
+<span class="hit"><span class="ln"> 16</span>     return s / max(k, 1)</span>
+<span><span class="ln"> 17</span> </span>
+<span><span class="ln"> 18</span> </span>
+<span class="hit"><span class="ln"> 19</span> def get_median(marks):</span>
+<span class="hit"><span class="ln"> 20</span>     srt = sorted(marks)</span>
+<span class="hit"><span class="ln"> 21</span>     limit = len(srt)</span>
+<span class="hit"><span class="ln"> 22</span>     answer = srt[limit // 2] if limit % 2 else sum(srt[limit // 2 - 1:limit // 2 + 1]) / 2</span>
+<span class="hit"><span class="ln"> 23</span>     return answer</span>
+<span><span class="ln"> 24</span> </span>
+<span><span class="ln"> 25</span> </span>
+<span class="hit"><span class="ln"> 26</span> def letter_grade(pts):</span>
+<span class="hit"><span class="ln"> 27</span>     assert pts is not None</span>
+<span class="hit"><span class="ln"> 28</span>     # step one</span>
+<span class="hit"><span class="ln"> 29</span>     for threshold, grade in [(85, &#x27;A&#x27;), (70, &#x27;B&#x27;), (55, &#x27;C&#x27;)]:</span>
+<span class="hit"><span class="ln"> 30</span>         if pts &gt;= threshold:</span>
+<span class="hit"><span class="ln"> 31</span>             return grade</span>
+<span class="hit"><span class="ln"> 32</span>     return &#x27;D&#x27;</span>
+<span><span class="ln"> 33</span> </span>
+<span><span class="ln"> 34</span> </span>
+<span><span class="ln"> 35</span> # simple approach</span>
+<span class="hit"><span class="ln"> 36</span> def build_report(students, marks):</span>
+<span class="hit"><span class="ln"> 37</span>     &quot;&quot;&quot;Return the result.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 38</span>     lines = []</span>
+<span class="hit"><span class="ln"> 39</span>     # loop over the input</span>
+<span class="hit"><span class="ln"> 40</span>     for nm, v in zip(students, marks):</span>
+<span class="hit"><span class="ln"> 41</span>         lines.append(f&#x27;{nm}: {v} ({letter_grade(v)})&#x27;)</span>
+<span class="hit"><span class="ln"> 42</span>     lines.append(f&#x27;mean={compute_mean(marks):.1f} median={get_median(marks)}&#x27;)</span>
+<span class="hit"><span class="ln"> 43</span>     return &#x27;\n&#x27;.join(lines)</span></pre><pre class="doc"><span><span class="ln">  1</span> # Orchid Valley College (fictional) - CS 110, Grade statistics</span>
+<span><span class="ln">  2</span> # Student: Kira M.</span>
+<span><span class="ln">  3</span> </span>
+<span><span class="ln">  4</span> </span>
+<span><span class="ln">  5</span> # based on lecture notes</span>
+<span><span class="ln">  6</span> def compute_mean(arr):</span>
+<span><span class="ln">  7</span>     # simple approach</span>
+<span><span class="ln">  8</span>     tally = 0</span>
+<span><span class="ln">  9</span>     for v in arr:</span>
+<span><span class="ln"> 10</span>         tally += v</span>
+<span class="hit"><span class="ln"> 11</span>     return tally / len(arr)</span>
+<span><span class="ln"> 12</span> </span>
+<span><span class="ln"> 13</span> </span>
+<span class="hit"><span class="ln"> 14</span> def middle_value(arr):</span>
+<span class="hit"><span class="ln"> 15</span>     s = sorted(arr)</span>
+<span class="hit"><span class="ln"> 16</span>     limit = len(s)</span>
+<span class="hit"><span class="ln"> 17</span>     answer = s[limit // 2] if limit % 2 else sum(s[limit // 2 - 1:limit // 2 + 1]) / 2</span>
+<span class="hit"><span class="ln"> 18</span>     return answer</span>
+<span><span class="ln"> 19</span> </span>
+<span><span class="ln"> 20</span> </span>
+<span><span class="ln"> 21</span> # loop over the input</span>
+<span class="hit"><span class="ln"> 22</span> def to_letter(score):</span>
+<span class="hit"><span class="ln"> 23</span>     &quot;&quot;&quot;Helper for the assignment.&quot;&quot;&quot;</span>
+<span class="hit"><span class="ln"> 24</span>     assert score is not None</span>
+<span class="hit"><span class="ln"> 25</span>     for cut, grade in [(85, &#x27;A&#x27;), (70, &#x27;B&#x27;), (55, &#x27;C&#x27;)]:</span>
+<span class="hit"><span class="ln"> 26</span>         if score &gt;= cut:</span>
+<span class="hit"><span class="ln"> 27</span>             return grade</span>
+<span class="hit"><span class="ln"> 28</span>     return &#x27;D&#x27;</span>
+<span><span class="ln"> 29</span> </span>
+<span><span class="ln"> 30</span> </span>
+<span><span class="ln"> 31</span> # loop over the input</span>
+<span class="hit"><span class="ln"> 32</span> def summary_text(names, arr):</span>
+<span class="hit"><span class="ln"> 33</span>     buf = []</span>
+<span class="hit"><span class="ln"> 34</span>     for name, v in zip(names, arr):</span>
+<span class="hit"><span class="ln"> 35</span>         buf.append(f&#x27;{name}: {v} ({to_letter(v)})&#x27;)</span>
+<span class="hit"><span class="ln"> 36</span>     buf.append(f&#x27;mean={compute_mean(arr):.1f} median={middle_value(arr)}&#x27;)</span>
+<span class="hit"><span class="ln"> 37</span>     return &#x27;\n&#x27;.join(buf)</span></pre></div>
+
+</body></html>

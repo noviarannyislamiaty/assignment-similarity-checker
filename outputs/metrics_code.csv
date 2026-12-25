@@ -1,0 +1,5 @@
+method,threshold,precision,recall,f1,roc_auc
+code_token_winnow,0.7738,0.9524,0.6667,0.7843,0.99
+code_ast_functions,1.0,1.0,0.6667,0.8,0.9988
+code_combined,0.51,0.8387,0.8667,0.8525,0.9984
+code_raw_baseline,0.16,0.4889,0.7333,0.5867,0.9711

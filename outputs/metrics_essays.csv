@@ -1,0 +1,6 @@
+method,threshold,precision,recall,f1,roc_auc
+winnow_containment,0.1818,1.0,0.9815,0.9907,1.0
+winnow_jaccard,0.056,1.0,1.0,1.0,1.0
+minhash_jaccard,0.0938,1.0,1.0,1.0,1.0
+tfidf_cosine,0.479,1.0,0.9815,0.9907,1.0
+winnow_no_filters,0.4522,0.8154,0.9815,0.8908,0.9995
